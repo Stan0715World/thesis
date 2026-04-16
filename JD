@@ -1,0 +1,272 @@
+[4/13/2026 8:28 AM] Benjermin davis: AI Integration Developer for ChatGPT and Cloud API
+
+Pavlo Krasnytsia
+
+Posted Apr 7, 2026
+
+About the job:
+We are seeking an AI Integration Developer to join our team and assist in the development and optimization of our systems using ChatGPT and Cloud API. The ideal candidate will have experience integrating AI solutions and can work independently to deliver high-quality results.
+What you’ll be working on:
+Develop and integrate AI solutions using ChatGPT and Cloud API.
+Collaborate with team members to ensure seamless integration of AI components.
+Test and optimize AI integrations for performance and accuracy.
+Maintain clear and detailed documentation of integration processes.
+[4/13/2026 8:30 AM] Benjermin davis: Build MVP Web App (Login + File Upload + AI Processing + Dashboard + PDF Reports)
+I’m looking for an experienced full-stack developer (or small team) to build a Minimum Viable Product (MVP) web application for a workers’ compensation analytics tool.
+The platform will allow users (primarily insurance brokers) to:
+Log in securely
+Upload loss run data (Excel/CSV)
+Process the data using AI
+View dashboards and generate reports
+Core Features
+1. User Authentication
+Email/password signup & login
+Password reset
+Basic user profile (name, company)
+2. File Upload System
+Upload Excel or CSV files
+Secure file storage per user
+Basic validation (file type, size)
+3. AI Data Processing (Key Feature)
+Parse uploaded loss run data
+Extract claim descriptions
+Use OpenAI API to classify claims into predefined categories
+Example categories:
+Strain / Sprain
+Slip / Fall
+Cut / Laceration
+(Full list will be provided)
+4. Dashboard (Analytics View)
+Total losses ($)
+Number of claims
+Claims by category
+Trend over time (monthly or yearly)
+Charts required:
+Bar chart → cause of injury
+Line chart → loss trend
+Pie chart → distribution
+5. Report Generation (PDF Export)
+Generate downloadable report from processed data
+Include:
+Summary metrics
+Top claim drivers
+Basic recommendations (templated or AI-generated)
+6. Client / Project Management
+Ability to create “clients” or “accounts”
+Upload multiple datasets per client
+View and manage past analyses
+Preferred Tech Stack (Flexible)
+Please propose your preferred stack. Ideal options:
+Frontend: React or Next.js
+Backend: Node.js / Supabase / Firebase
+Database: PostgreSQL
+Auth: Supabase Auth or Firebase Auth
+Storage: AWS S3 or Supabase Storage
+Charts: Chart.js / Recharts
+AI: OpenAI API
+Project Timeline:
+This project is currently in the planning and scoping phase. Development is expected to begin within the next 90–120 days.
+At this stage, I am looking to:
+Gather accurate estimates
+Identify the right development partner
+Refine scope and technical approach
+[4/13/2026 8:31 AM] Benjermin davis: Part-Time AI-Native Front-End & Web Developer for SaaS Application
+Introduction
+CIOS is seeking a talented and motivated part-time AI-native front-end and web developer to join our team. The successful candidate will contribute to the development of our SaaS application and website, ensuring an optimal user experience and seamless integration with our AI functionalities.
+This role is focused primarily on product front-end development, with support on marketing/web pages where needed. There is a strong possibility for this to become a full-time role soon.
+What you’ll do
+Build and improve front-end product features for the CIOS platform
+Turn product and design ideas into clean, usable interfaces
+Support front-end development for our website and landing pages
+Work closely with product leadership in a fast-moving startup environment
+Use modern AI coding tools to speed up development and iteration
+What we’re looking for
+Strong front-end skills in React, TypeScript, and modern UI development
+Experience building SaaS products or startup software
+Good eye for clean UX and structured product flows
+Comfortable working independently and moving fast
+Strong use of AI coding tools in day-to-day development
+Nice to have: Next.js, Tailwind, basic back-end understanding, Framer development
+[4/13/2026 8:32 AM] Benjermin davis: Sr. Software Engineer (AI-Augmented)
+Role Summary
+You'll join a small team building full-stack web and desktop applications, high-performance React data products and dashboards, as well as integrating AI into engineering workflows and end user products.
+Beyond building, you'll provide technical strategy consulting — helping shape AI-enabled development workflows, establishing engineering best practices, and driving code maintainability across projects. We care deeply about flexibility, simplicity, extensibility, and investing in testing and documentation that keeps systems healthy as they grow.
+You'll work independently with support from Zoo Hill Data leadership, and you'll need to be flexible enough to plug into different projects as priorities shift.
+What You'll Build
+Our clients operate in market research across entertainment, sports, and media — domains with large, complex datasets including syndicated survey data, audience measurement, and consumer insights. You'll build the tools that make this data accessible, interactive, and actionable.
+High-performance React dashboards — Interactive, data-rich interfaces that handle complex data visualization, filtering, and real-time updates at scale.
+AI-powered query and insights systems — Pipelines that translate business questions into accurate SQL against complex enterprise databases. Users ask in plain English; the system resolves dimensions, filters, and measures to produce correct queries and present results in clear, actionable views.
+Full-stack web applications — End-to-end products using modern frameworks (TanStack Start, React, TypeScript) with AI-accelerated development workflows.
+Shared UI components and data patterns — Reusable dashboard components, data fetching patterns, and design system elements that maintain consistency and accelerate development across projects.
+Desktop developer tools — Internal tooling that enhances AI-powered development workflows, giving agents and developers richer interfaces for collaboration and productivity.
+Document intelligence tools — AI systems that operate across large repositories of research reports and client deliverables to surface patterns, answer questions, and generate summaries.
+Required Experience
+You've built production apps, systems, and data pipelines where AI (Claude Code, Cursor, Copilot, or similar) was a core method to generate the code efficiently — and you can talk through specific experiences where you felt the AI starting to struggle, and how you approached restructuring to keep it productive
+You have strong fundamentals: data modeling, API design, system architecture, debugging production issues
+Full-stack web development experience with React and TypeScript. Experience with TanStack Start (or a proven track record of rapidly learning modern full-stack frameworks) is required — this is our primary stack
+You're proficient in Python for backend and data pipeline work
+You're comfortable living in a terminal — whether it's Warp, iTerm, or your own custom setup, you navigate and build fluently from the command line
+You can work independently — you'll own the technical direction day-to-day with periodic alignment from leadership
+[4/13/2026 8:33 AM] Benjermin davis: Twilio and Retell AI Specialist for Call Integration
+About the position:
+We are seeking an experienced professional to integrate a Twilio phone number with a Retell AI voice agent. The primary objective is to ensure that incoming calls to the Twilio number are seamlessly managed by the Retell AI agent. This task is straightforward, but successful completion may lead to additional opportunities.
+What you’ll deliver:
+Connect Twilio phone number to Retell AI.
+Configure the necessary webhook and call routing.
+Ensure calls are directed to the AI voice agent without issues.
+Test the setup to ensure functionality and reliability.
+[4/13/2026 8:35 AM] Benjermin davis: Seeking Artificial Intelligence Experts for Innovative Projects
+We are looking for talented Artificial Intelligence experts to join our team for various innovative projects. Ideal candidates will have experience in machine learning, natural language processing, and computer vision. You will work closely with our developers and data scientists to design and implement AI solutions that drive efficiency and enhance our products. If you have a passion for AI and a proven track record, we want to hear from you!
+[4/13/2026 8:35 AM] Benjermin davis: AI Technical Architect Needed (Workshops + Solution Design)
+
+Summary
+Overview
+
+We’re looking for an experienced AI Technical Architect to support us in designing and delivering AI workshops, with a strong focus on translating business needs into technical architectures and scalable solutions.
+
+This role sits between strategy and execution — not just coding, but not purely consulting either.
+
+About Us
+
+We are Zylo Solutions, a software development and AI engineering company working across:
+
+Healthcare
+Real Estate
+SaaS & Startups
+
+We build AI systems, automation workflows, and custom platforms. We’re now expanding into AI consulting and workshops, helping businesses understand and implement AI solutions.
+
+What We Need
+
+We need someone who can:
+
+👉 Translate business use cases into technical AI architectures
+👉 Design scalable systems using LLMs, APIs, and automation tools
+👉 Support and contribute to AI workshops (technical side)
+👉 Help define how solutions should actually be built
+
+Responsibilities
+Design AI system architectures (agents, workflows, integrations)
+Map business problems → technical solutions
+Define tech stacks for different use cases
+Support workshop delivery with technical insights
+Collaborate with our dev team on feasibility and execution
+Help create documentation for scalable implementations
+Required Skills
+Strong experience with AI/LLMs (OpenAI, LangChain, etc.)
+Experience designing AI agent systems and automation workflows
+Solid understanding of APIs, backend systems, and integrations
+Experience with tools like Python, FastAPI, Node.js (or similar)
+Ability to explain technical concepts clearly to non-technical audiences
+
+Must Have
+
+Experience working with consulting firms or agencies
+Exposure to healthcare, SaaS, or enterprise systems
+
+Engagement
+Project-based to start
+Potential long-term role
+Opportunity to work on both consulting + implementation side
+[4/13/2026 8:36 AM] Benjermin davis: AI Automation Specialist Needed for Process Improvement
+
+Summary
+We are looking for an experienced automation specialist to assist us in streamlining our processes using AI agents. This role involves evaluating our current workflows and identifying opportunities for automation to enhance efficiency. The ideal candidate will have a strong background in AI tools and automation strategies. You will collaborate with our team to implement solutions that can save time and reduce manual tasks. If you are passionate about leveraging technology to optimize operations, we would love to hear from you!
+[4/13/2026 8:36 AM] Benjermin davis: AI Software Engineer for Innovative Projects
+
+Summary
+We are seeking a talented AI Software Engineer to join our team and contribute to cutting-edge artificial intelligence projects. The ideal candidate will have experience in designing, developing, and implementing AI algorithms and models. You will collaborate closely with our data scientists and product managers to create scalable solutions that enhance our applications. Strong problem-solving skills and a passion for AI technology are essential. If you're looking to make an impact in the AI field, we want to hear from you!
+[4/13/2026 8:36 AM] Benjermin davis: AI agent developer
+
+Key responsibilities include designing and building AI-powered tools tailored to the disability and healthcare sector, integrating systems with platforms such as CRMs, rostering tools, and NDIS-related systems, and ensuring all solutions meet strict privacy, security, and compliance requirements. You will also be expected to continuously refine and optimise AI models to improve performance, accuracy, and usability, while staying ahead of emerging technologies in the AI and healthcare space. This models is something I want staff and office staff putting data into and it getting better over time. Would like to sit over zoom or in person to discuss the vision I want. I want someone to Build AI systems that streamline workflows and significantly reduce operational costs Develop scalable AI-powered solutions designed to grow the business
+ proven experience in software development (preferably Python, JavaScript, or similar), hands-on experience with AI/ML models and frameworks (such as OpenAI, LangChain, or similar agent-based architectures), and a strong understanding of system design, APIs, and cloud-based deployments.
+[4/13/2026 8:37 AM] Benjermin davis: AI Developer
+Summary
+Help Wanted: AI Development Specialist (Marketing & Customer Service Automation)
+
+Company: LLG National Law Group (or affiliated entity)
+
+Location: Remote
+
+Compensation: Competitive – Based on Experience + Performance Incentives
+
+Position Overview
+
+We are seeking a highly skilled AI Development Specialist to design, implement, and optimize artificial intelligence systems that enhance our marketing operations and customer service workflows. This role will be instrumental in building scalable automation tools that drive lead generation, client engagement, and operational efficiency across a national platform.
+
+Key Responsibilities
+
+AI & Automation Development
+
+Design and deploy AI-driven systems for lead intake, qualification, and routing
+
+Build and optimize chatbots, voice bots, and automated response systems
+
+Integrate AI tools with CRM platforms (e.g., Clio, Salesforce, HubSpot)
+
+Marketing Optimization
+
+Develop AI tools for ad copy generation, campaign optimization, and audience targeting
+
+Implement machine learning models to analyze conversion rates, click-through rates, and ROI
+
+Automate social media content pipelines and influencer engagement tracking
+
+Customer Service Enhancement
+
+Create intelligent systems to handle client inquiries, scheduling, and follow-ups
+
+Develop NLP-based solutions for email, SMS, and live chat automation
+
+Improve response times and customer satisfaction through AI-driven workflows
+
+
+
+Data & Analytics
+
+Build dashboards and reporting tools to monitor performance metrics and KPIs
+
+Utilize predictive analytics for client behavior and case acquisition trends
+
+Continuously refine models based on real-world performance data
+
+Qualifications
+Proven experience in AI/ML development, automation, or related field
+
+Strong proficiency in:
+
+Python, JavaScript, or similar languages
+
+OpenAI / LLM integrations
+
+API development and system integrations
+
+Experience with CRM systems, marketing automation tools, and data analytics platforms
+
+Knowledge of natural language processing (NLP) and conversational AI
+
+Ability to translate business needs into scalable technical solutions
+
+Preferred Qualifications
+Experience in legal, real estate, or service-based industries
+
+Familiarity with Clio or legal case management systems
+
+Background in digital marketing, paid ads, or lead generation systems
+
+Experience building voice AI or call center automation systems
+
+What We Offer
+Opportunity to build and lead AI infrastructure for a national organization
+
+Flexible work environment (remote/hybrid options)
+
+Performance-based bonuses tied to measurable impact
+
+Long-term growth opportunity in a rapidly expanding operation
+
+How to Apply
+
+Submit your resume, portfolio (if applicable), and a brief summary of AI systems you’ve built or deployed. Include examples of how your work improved marketing performance or customer engagement.
+
+We are not looking for theorists — we want builders. If you can design it, deploy it, and scale it, we want to hear from you.
